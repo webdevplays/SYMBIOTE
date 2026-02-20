@@ -1,0 +1,7 @@
+{
+  "name": "Symbiote Protocol",
+  "description": "Digital life on the blockchain. Your tokens are alive. Nurture, evolve, and spread your symbiotic organism.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
